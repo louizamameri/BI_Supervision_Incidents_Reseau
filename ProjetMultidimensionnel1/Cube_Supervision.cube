@@ -1,0 +1,825 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="c6140c28-2380-4ca1-bf00-4a56184b55e8" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Cube_Supervision</ID>
+  <Name>Cube_Supervision</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="32" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2083" scrolltop="-2450" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="3863" y="5574" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DIM_INTERVENTION" left="11602" top="11719" logicalid="16" controlid="1" masterid="0" hint1="0" hint2="0" width="3440" height="2240" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000700d0000c0080000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_INTERVENTION" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FAIT_INCIDENT_MAINTENANCE" left="5657" top="10339" logicalid="17" controlid="2" masterid="0" hint1="0" hint2="0" width="3545" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000d90d000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_FAIT_INCIDENT_MAINTENANCE" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DIM_HEURE" left="5780" top="6404" logicalid="18" controlid="3" masterid="0" hint1="0" hint2="0" width="3000" height="1535" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000ff050000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_HEURE" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DIM_EQUIPEMENT" left="11400" top="353" logicalid="19" controlid="4" masterid="0" hint1="0" hint2="0" width="3440" height="3298" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000700d0000e20c0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_EQUIPEMENT" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FAIT_PERFORMANCE" left="5560" top="0" logicalid="20" controlid="5" masterid="0" hint1="0" hint2="0" width="3440" height="4004" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000700d0000a40f0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_FAIT_PERFORMANCE" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DIM_DATE" left="20" top="0" logicalid="21" controlid="6" masterid="0" hint1="0" hint2="0" width="3140" height="4004" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000440c0000a40f0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_DATE" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" left="5929" top="17739" logicalid="22" controlid="7" masterid="0" hint1="0" hint2="0" width="3000" height="2593" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000210a0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_INCIDENT" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8902" top="12440" logicalid="23" controlid="8" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Maintenance_Intervention]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="2" sourceattachpoint="12" destattachpoint="23" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="11602" y="12839" />
+              <point x="9202" y="12839" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1741" top="3505" logicalid="24" controlid="9" masterid="0" hint1="0" hint2="0" width="5988" height="7134" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Maintenance_Date_Evenement]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="2" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="2140" y="4004" />
+              <point x="2140" y="7171" />
+              <point x="7429" y="7171" />
+              <point x="7429" y="10339" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7030" top="15039" logicalid="25" controlid="10" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Maintenance_Incident]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="2" sourceattachpoint="4" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7429" y="17739" />
+              <point x="7429" y="15339" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="91" top="3505" logicalid="26" controlid="11" masterid="0" hint1="0" hint2="0" width="5988" height="7134" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Maintenance_Date_Cloture]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="2" sourceattachpoint="1" destattachpoint="0" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="490" y="4004" />
+              <point x="490" y="7171" />
+              <point x="5779" y="7171" />
+              <point x="5779" y="10339" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8779" top="3152" logicalid="27" controlid="12" masterid="0" hint1="0" hint2="0" width="4741" height="7487" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Maintenance_Equipement]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="2" sourceattachpoint="5" destattachpoint="12" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="13120" y="3651" />
+              <point x="13120" y="6995" />
+              <point x="9079" y="6995" />
+              <point x="9079" y="10339" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6881" top="3704" logicalid="28" controlid="13" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Performance_Heure]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="5" sourceattachpoint="4" destattachpoint="5" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7280" y="6404" />
+              <point x="7280" y="4004" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8700" top="1603" logicalid="29" controlid="14" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Performance_Equipement]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="5" sourceattachpoint="14" destattachpoint="17" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="11400" y="2002" />
+              <point x="9000" y="2002" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2860" top="1603" logicalid="30" controlid="15" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Performance_Date]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="5" sourceattachpoint="17" destattachpoint="16" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="3160" y="2002" />
+              <point x="5560" y="2002" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2083</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-2450</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>75</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="1bda7c4d-1cc0-4e61-9ac7-d8258eeb16d7">
+      <ID>DIM HEURE</ID>
+      <Name>Heure</Name>
+      <DimensionID>DIM HEURE</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="87c78a63-db80-4b8f-a6aa-1b680d73d548">
+          <AttributeID>Id Heure</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="52306372-b6ab-476e-8547-ac6e3349d7ea">
+          <AttributeID>Heure</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="1818cabf-a64d-4459-bbec-755a2789b29c">
+      <ID>DIM DATE</ID>
+      <Name>Date</Name>
+      <DimensionID>DIM DATE</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="4b14fe57-18aa-4d6e-a486-6ec13d33a73d">
+          <AttributeID>Id Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c36d6a3b-4f6e-43ce-9d2b-cb83a6a9c663">
+          <AttributeID>Date Complete</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a732f609-2464-4a4a-a5a6-86b313f61476">
+          <AttributeID>Jour</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="bb0d0144-be97-432b-908a-338b255c8d67">
+          <AttributeID>Mois</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5f1b58ad-990a-4c2b-8536-8b5babb2b243">
+          <AttributeID>Trimestre</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2ce732d3-c484-4d25-9d4a-020442f4bc7c">
+          <AttributeID>Annee</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="99998431-66e1-4d82-9e8d-556c1d45b936">
+          <HierarchyID>Hiérarchie</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="93f4cd78-8f51-40ae-85b0-bf791595012d">
+      <ID>DIM EQUIPEMENT</ID>
+      <Name>Equipement</Name>
+      <DimensionID>DIM EQUIPEMENT</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="7bf9fb03-6df6-4f32-ab29-bf33f61280e1">
+          <AttributeID>Id Equipement Dw</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d98631b6-f0b8-4ff3-af36-0574354788df">
+          <AttributeID>Code Equipement</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b5c73382-3f3d-45ec-ad40-949d9bafbd3e">
+          <AttributeID>Nom</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c98ce310-7373-4dd8-9cfb-b62637404402">
+          <AttributeID>Type</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0de9a528-c6d2-40c6-b6ee-2eb39818f687">
+          <AttributeID>Site</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="843b90d4-22ae-48a7-a6dc-0da4b6971bce">
+          <AttributeID>Ville</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2baaec57-50c8-46f6-a2e6-6d6953a4a2f5">
+          <AttributeID>Region</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="4137105b-de30-4436-add6-46a22d98e3b2">
+          <HierarchyID>Hiérarchie</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="5db56496-25f4-4f6d-a861-b41dd6a66cd6">
+      <ID>DIM INTERVENTION</ID>
+      <Name>Intervention</Name>
+      <DimensionID>DIM INTERVENTION</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c28b282d-3022-46e4-9e48-13f29bc7d8ca">
+          <AttributeID>Id Intervention Dw</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="284d40de-5001-4835-8f42-cec8df391160">
+          <AttributeID>Type Intervention</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4b1b1894-f983-4feb-96aa-17fcda8aa4fb">
+          <AttributeID>Technicien</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b4303733-92a8-4e0a-91ba-e40ebaf903e1">
+          <AttributeID>Statut</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="ffca97d0-04dc-450d-8fd7-14ae2bc83065">
+      <ID>DIM INCIDENT</ID>
+      <Name>Incident</Name>
+      <DimensionID>DIM INCIDENT</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="e937dcd5-03ba-4441-9856-d9841af02b3a">
+          <AttributeID>Id Incident Dw</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b21500a9-2282-4a8d-8d57-1bedc7e9fb8f">
+          <AttributeID>Code Incident</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b928cc23-1188-4be3-b567-6d557c7fedcb">
+          <AttributeID>Type</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ce8d6f49-2d1b-4f41-95f2-05377ba5d64a">
+          <AttributeID>Gravite</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e4bb57fd-f117-49a4-ad5f-a4680ce61c57">
+          <AttributeID>Etat</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="9da3abb3-6535-447b-8f41-3a9afb45513e">
+      <ID>Id Date Cloture</ID>
+      <Name>Date Cloture</Name>
+      <DimensionID>DIM DATE</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="6b67718f-7379-4096-b8c5-0fffb4c12301">
+          <AttributeID>Id Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="991618ce-3fc3-4750-b0bd-fb079691fca5">
+          <AttributeID>Date Complete</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5fb0f45a-4f89-4591-9b02-8d876adef7b4">
+          <AttributeID>Jour</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="da1b5b5c-8e92-4e28-bdcb-6202491ad5b4">
+          <AttributeID>Mois</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ae55ddd3-a41c-4d5d-b1c1-192aaac37763">
+          <AttributeID>Trimestre</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5d347657-483f-4a7c-b153-e64722fa7390">
+          <AttributeID>Annee</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="845d3697-08b6-4196-a498-cd09ac1507c2">
+          <HierarchyID>Hiérarchie</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="244d6ff9-7e0f-4fc0-8e5f-3f658c39c4f4">
+      <ID>FAIT PERFORMANCE</ID>
+      <Name>FAIT PERFORMANCE</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="78c92b6f-9249-415a-96a0-7bba9c5a0a07">
+          <ID>Cpu</ID>
+          <Name>CPU total</Name>
+          <Source dwd:design-time-name="76b5c70b-0520-4b52-ac46-0e76119b39fd">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="12829a93-68d8-4cb3-8be9-d4091a61dca5">
+              <TableID>dbo_FAIT_PERFORMANCE</TableID>
+              <ColumnID>cpu</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c0435925-1383-4197-8578-dbbd86b3e49d">
+          <ID>Memoire</ID>
+          <Name>Memoire total</Name>
+          <Source dwd:design-time-name="e37c7de9-3fe5-4b91-b7cf-cfa1dc89db1c">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="71fec8f8-4334-45cf-bfef-2e898f775c4e">
+              <TableID>dbo_FAIT_PERFORMANCE</TableID>
+              <ColumnID>memoire</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="9b01d50f-f749-48f7-8bbd-a28806fdccb0">
+          <ID>Trafic</ID>
+          <Name>Trafic total</Name>
+          <Source dwd:design-time-name="eecf777f-48c9-4762-8c0f-0b88596f8702">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="92c3d330-73da-40a2-aa48-6becec0b3127">
+              <TableID>dbo_FAIT_PERFORMANCE</TableID>
+              <ColumnID>trafic</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="b1d0a734-67d8-425e-9499-2c65beabc900">
+          <ID>Latence</ID>
+          <Name>Latence total</Name>
+          <Source dwd:design-time-name="dbc60803-3843-49d3-8e42-9268c9a9802f">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="e4052a73-eb88-430c-b14e-2b3da8b5eabe">
+              <TableID>dbo_FAIT_PERFORMANCE</TableID>
+              <ColumnID>latence</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="32f44b73-65bf-4e8a-8f40-14aacdece511">
+          <ID>Est Degrade</ID>
+          <Name>Est Degrade</Name>
+          <Source dwd:design-time-name="211d0041-8e0b-4b1e-8883-dbffe0e8bcb7">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="fc24d05c-7c46-46ec-ad75-063d2f836b04">
+              <TableID>dbo_FAIT_PERFORMANCE</TableID>
+              <ColumnID>est_degrade</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="062c3b8e-5ccc-4ee5-88c9-214d5b433425">
+          <ID>FAIT PERFORMANCE Nombre</ID>
+          <Name>Nb releves</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="220be7c3-329f-4e10-9f28-3e921f589feb">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="8b15ea71-c711-4e43-94da-ea4ef83ce058">
+              <TableID>dbo_FAIT_PERFORMANCE</TableID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="bfbf87f8-410a-45a5-965e-a60dee7844be">
+          <ID>Est Degrade - FAIT PERFORMANCE</ID>
+          <Name>Nb degrades</Name>
+          <Source dwd:design-time-name="ca3bc208-be97-4224-9421-f3fd4f359f0f">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="5e2e5a8c-1214-41c8-a91f-11be1fb13671">
+              <TableID>dbo_FAIT_PERFORMANCE</TableID>
+              <ColumnID>est_degrade</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="9ff7fa99-b50f-4390-af2c-3afb5764b0a6">
+          <CubeDimensionID>DIM HEURE</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="bb7effba-a9c3-4a75-9385-20f877415ddf">
+              <AttributeID>Id Heure</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6f168745-bfd6-4764-9af6-240bf908989f">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="dd5205b3-f7c9-4273-850f-aea3e673138c">
+                    <TableID>dbo_FAIT_PERFORMANCE</TableID>
+                    <ColumnID>id_heure</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="157b9961-7fa5-4f8d-9577-e89288b79fba">
+          <CubeDimensionID>DIM DATE</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="6935049d-efa6-45db-bedd-32f231f07f1a">
+              <AttributeID>Id Date</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="062c5900-29c6-4d1d-be53-5f60283f0c80">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="dbde66f6-b29d-46a7-b014-b326d464fd28">
+                    <TableID>dbo_FAIT_PERFORMANCE</TableID>
+                    <ColumnID>id_date</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="3bf553d5-5e19-4412-a59c-c8be3aafc36d">
+          <CubeDimensionID>DIM EQUIPEMENT</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="f23c5925-23ab-4bb5-8962-429047a83d0b">
+              <AttributeID>Id Equipement Dw</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="641f8412-c0ee-462e-a6ec-6891040ac73b">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="a2583c82-cf65-4bd3-a6a7-29fa1c3b8d6e">
+                    <TableID>dbo_FAIT_PERFORMANCE</TableID>
+                    <ColumnID>id_equipement_dw</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="8d65735e-f5d0-4314-9131-d12ead0f7896">
+      <ID>FAIT INCIDENT MAINTENANCE</ID>
+      <Name>FAIT INCIDENT MAINTENANCE</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="2906a1b0-1e8b-4708-a1ed-600d7a3eab41">
+          <ID>Nb Incidents</ID>
+          <Name>Nb Incidents</Name>
+          <Source dwd:design-time-name="caeb4811-529c-4e2e-8bbe-8bf4ff3fd530">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="8c7ee86d-edd8-4e02-9492-d6e92478b513">
+              <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+              <ColumnID>nb_incidents</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="30d9479c-1653-4a5c-8b0e-111e25b9864a">
+          <ID>Duree Resolution</ID>
+          <Name>Duree Resolution</Name>
+          <Source dwd:design-time-name="c6c25066-8cb4-4961-82d7-4121435fcf95">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="ac8e0fa7-2291-4c90-a14a-adc26c6a82b2">
+              <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+              <ColumnID>duree_resolution</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="6a7ae7c2-62fd-4089-8a86-334fea8d2def">
+          <ID>Nb Interventions</ID>
+          <Name>Nb Interventions</Name>
+          <Source dwd:design-time-name="03372550-d31e-4b46-a2e5-5ed95545ec2f">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="a5581f59-b51c-4e8c-95ac-b6265eddc504">
+              <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+              <ColumnID>nb_interventions</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="3dbc9cbf-d3b4-4bd8-8d90-3571702a9e91">
+          <ID>Duree Intervention</ID>
+          <Name>Duree Intervention</Name>
+          <Source dwd:design-time-name="1cd5a046-096d-4390-b404-d7916183500d">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="ac5ce6d5-d00a-4a5b-a5cb-a42d9fe7a1df">
+              <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+              <ColumnID>duree_intervention</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="b653baff-8e4b-483f-8a65-3a776903420c">
+          <ID>Cout Intervention</ID>
+          <Name>Cout Intervention</Name>
+          <Source dwd:design-time-name="187cda5f-f011-4198-88f4-e12bcf88dcb0">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="8a04aad5-08bd-49e6-84c7-cde775505b3d">
+              <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+              <ColumnID>cout_intervention</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="cb61c6ca-e368-4358-bde8-641d64e32169">
+          <ID>Est Resolu</ID>
+          <Name>Est Resolu</Name>
+          <Source dwd:design-time-name="e2d162df-a012-4e25-afcb-547ecf3786ee">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="77a73648-5819-45aa-87e5-218bfcfe99e0">
+              <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+              <ColumnID>est_resolu</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="9f095a02-ec96-4de0-aa08-f2daa14bb0e7">
+          <ID>FAIT INCIDENT MAINTENANCE Nombre</ID>
+          <Name>FAIT INCIDENT MAINTENANCE Nombre</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="a775f599-583f-4a58-9143-7688c8f00060">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="f64ea1dd-8a9e-42ed-bd85-a591935ccdca">
+              <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="73133b20-cb0e-4703-943b-90db93b6e594">
+          <ID>Est Resolu - FAIT INCIDENT MAINTENANCE</ID>
+          <Name>Nb resolus</Name>
+          <Source dwd:design-time-name="5b6ead25-0765-41aa-9896-97e444af173b">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d962c981-e26a-4d8d-aadb-23ab678ea1da">
+              <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+              <ColumnID>est_resolu</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="2afaf137-dcd6-4e2a-94b9-1ff206bca7a7">
+          <CubeDimensionID>DIM INCIDENT</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="e984eb0c-8c6e-4872-b574-1bb545f384a1">
+              <AttributeID>Id Incident Dw</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="86998269-54a6-43bb-802e-d79e5b44b3cd">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="6dd28eac-0171-48dc-9c76-1f3801818c5e">
+                    <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+                    <ColumnID>id_incident_dw</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="fd0ffcf1-e7b5-44b8-82e8-de652cf7a9f1">
+          <CubeDimensionID>DIM EQUIPEMENT</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="85ce1da0-48f1-4541-824c-857dca788897">
+              <AttributeID>Id Equipement Dw</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="439bb873-e344-40cb-893a-d517a521cfb7">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="27f36c22-a777-490b-8952-70bc36c88f63">
+                    <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+                    <ColumnID>id_equipement_dw</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="bce5d8f7-3e26-4bdb-8e7d-75a0391239c7">
+          <CubeDimensionID>DIM DATE</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="456d6697-9c4c-48c8-8596-2e4e76a274d4">
+              <AttributeID>Id Date</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="1166147c-982d-45cc-922c-23255c312067">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e2a3e903-918f-414f-9f3c-4478d6f1f58a">
+                    <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+                    <ColumnID>id_date_evenement</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="168d2e60-4fae-49f9-87dc-6d55ed9c507b">
+          <CubeDimensionID>DIM INTERVENTION</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="8801a08f-fec8-4111-a36f-2b2f310eccf0">
+              <AttributeID>Id Intervention Dw</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="0017b001-d343-4b78-9642-aabc1d13435b">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="4c9656ba-cdce-4ecb-827c-85821939d13d">
+                    <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+                    <ColumnID>id_intervention_dw</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="cd38a52d-8ce2-449b-b726-6ee56d32168c">
+          <CubeDimensionID>Id Date Cloture</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="5d7dbebf-05df-4996-acb0-66d1784b2ecc">
+              <AttributeID>Id Date</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="b0c3159c-59dc-4987-988d-bb2b2a5d5ffd">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="dc96e593-411d-4b07-9d90-8c5392dc70d5">
+                    <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+                    <ColumnID>id_date_cloture</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="dc4b271d-fa50-46d0-a68f-80b540c566b0">
+    <DataSourceViewID>BI Supervision Incidents Reseau DW</DataSourceViewID>
+  </Source>
+  <MdxScripts>
+    <MdxScript dwd:design-time-name="5968c6dc-d996-403b-b35b-245560872328">
+      <ID>MdxScript</ID>
+      <Name>MdxScript</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Commands>
+        <Command>
+          <Text>/*
+La commande CALCULATE contrôle l'agrégation des cellules feuilles dans le cube.
+Si la commande CALCULATE est supprimée ou modifiée, les données au sein du cube sont affectées.
+Vous devez modifier cette commande uniquement si vous spécifiez manuellement la façon dont le cube est agrégé.
+*/
+CALCULATE; 
+CREATE MEMBER CURRENTCUBE.[Measures].[Taux incidents critiques] AS
+ IIF([Measures].[Nb incidents]=0, NULL,
+  ([Measures].[Nb incidents],[Incident].[Gravite].&amp;[Critique]) / [Measures].[Nb incidents]),
+ FORMAT_STRING="Percent", VISIBLE=1;
+CREATE MEMBER CURRENTCUBE.[Measures].[MTTR heures] AS
+ IIF([Measures].[Nb resolus]=0, NULL, [Measures].[Duree resolution]/[Measures].[Nb resolus]),
+ FORMAT_STRING="#,##0.00", VISIBLE=1;
+CREATE MEMBER CURRENTCUBE.[Measures].[CPU moyen] AS
+ IIF([Measures].[Nb releves]=0, NULL, [Measures].[CPU total]/[Measures].[Nb releves]),
+ FORMAT_STRING="#,##0.00", VISIBLE=1;
+CREATE MEMBER CURRENTCUBE.[Measures].[Latence moyenne] AS
+ IIF([Measures].[Nb releves]=0, NULL, [Measures].[Latence total]/[Measures].[Nb releves]),
+ FORMAT_STRING="#,##0.00", VISIBLE=1;
+CREATE MEMBER CURRENTCUBE.[Measures].[Memoire moyenne] AS
+ IIF([Measures].[Nb releves]=0, NULL, [Measures].[Memoire total]/[Measures].[Nb releves]),
+ FORMAT_STRING="#,##0.00", VISIBLE=1;
+CREATE MEMBER CURRENTCUBE.[Measures].[Trafic moyen] AS
+ IIF([Measures].[Nb releves]=0, NULL, [Measures].[Trafic total]/[Measures].[Nb releves]),
+ FORMAT_STRING="#,##0.00", VISIBLE=1;
+CREATE MEMBER CURRENTCUBE.[Measures].[Taux degrade] AS
+ IIF([Measures].[Nb releves]=0, NULL, [Measures].[Nb degrades]/[Measures].[Nb releves]),
+ FORMAT_STRING="Percent", VISIBLE=1;</Text>
+        </Command>
+      </Commands>
+    </MdxScript>
+  </MdxScripts>
+</Cube>

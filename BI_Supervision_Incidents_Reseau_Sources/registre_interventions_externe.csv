@@ -1,0 +1,91 @@
+﻿Ref_Intervention;Code_Equipement;Ref_Incident;Date_Intervention;Technicien;Type_Intervention;Description;Duree_Minutes;Cout_DA;Statut
+INT-001;EQ-001;INC-001;2026-01-05;M. Saidi;Remplacement;Remplacement du module;60;7000;Terminée
+INT-002;EQ-002;INC-002;2026-01-09;L. Ait Ali;Remplacement;Diagnostic de connectivité;120;14500;Terminée
+INT-003;EQ-003;INC-003;2026-01-13;;Réparation;Remplacement du module;180;14250;Terminée
+INT-004;EQ-004;INC-004;2026-01-17;A. Benali;Diagnostic;Remplacement du module;60;12500;Terminée
+INT-005;EQ-005;INC-005;2026-01-21;N. Amrane;Maintenance corrective;Diagnostic de connectivité;180;12000;Terminée
+INT-006;EQ-006;INC-006;2026-01-25;L. Ait Ali;Réparation;Vérification des interfaces;165;1500;Terminée
+INT-007;EQ-007;INC-007;2026-01-29;M. Saidi;Remplacement;Remplacement du module;45;12500;Terminée
+INT-008;EQ-008;INC-008;14/02/2026;N. Amrane;Diagnostic;Remplacement du module;150;11500;Terminée
+INT-009;EQ-009;INC-009;2026-02-06;A. Benali;Réparation;Vérification des interfaces;60;12000;Terminée
+INT-010;EQ-010;INC-010;2026-02-10;S. Haddad;Réparation;Diagnostic de connectivité;105;4500;Terminée
+INT-011;EQ-011;INC-011;03-04-2026;L. Ait Ali;Réparation;Remplacement du module;120;13500;Terminée
+INT-012;EQ-012;INC-012;2026-02-18;A. Benali;Remplacement;Réinitialisation et tests;60;2500;Terminée
+INT-013;EQ-013;INC-013;2026-02-22;A. Benali;Diagnostic;Vérification des interfaces;180;11500;Terminée
+INT-014;EQ-014;INC-014;2026-02-26;M. Saidi;Diagnostic;Remplacement du module;30;2250;Terminée
+INT-015;EQ-015;INC-015;2026-03-02;S. Haddad;Réparation;Réinitialisation et tests;195;7250;Terminée
+INT-016;EQ-016;INC-016;2026-03-06;M. Saidi; maintenance corrective ;Vérification des interfaces;30;11250;Terminée
+INT-017;EQ-017;INC-017;2026-03-10;M. Saidi;Remplacement;Remplacement du module;60;13750;Terminée
+INT-018;EQ-018;INC-018;2026-03-14;A. Benali;Réparation;Vérification des interfaces;180;12250;Terminée
+INT-019; EQ-019 ;INC-019;2026-03-18;S. Haddad;Diagnostic;Vérification des interfaces;165;9250;Terminée
+INT-020;EQ-020;INC-020;2026-03-22;M. Saidi;Réparation;Remplacement du module;75;7750;Terminée
+INT-021;EQ-021;INC-021;2026-03-26;N. Amrane;Diagnostic;Réinitialisation et tests;135;2250;Terminée
+INT-022;EQ-022;INC-022;2026-03-30;N. Amrane;Maintenance corrective;Remplacement du module;90;7000;Terminée
+INT-023;EQ-023;INC-023;2026-04-03;N. Amrane;Diagnostic;Diagnostic de connectivité;135;12500;Terminée
+INT-024;EQ-024;INC-024;2026-04-07;A. Benali;Maintenance corrective;Remplacement du module;75;1250;Terminée
+INT-025;EQ-025;INC-025;2026-04-11;S. Haddad;Maintenance corrective;Réinitialisation et tests;1h30;4750;Terminée
+INT-026;EQ-026;INC-026;2026-04-15;A. Benali;Maintenance corrective;Remplacement du module;135;6250;Terminée
+INT-027;EQ-027;INC-027;2026-04-19;A. Benali;Maintenance corrective;Réinitialisation et tests;180;12500;Terminée
+INT-028;EQ-028;INC-028;2026-04-23;A. Benali;Diagnostic;Remplacement du module;150;13250;Terminée
+INT-029;EQ-029;INC-029;2026-04-27;M. Saidi;Diagnostic;Diagnostic de connectivité;90;2 500,50;Terminée
+INT-030;EQ-030;INC-030;2026-05-01;N. Amrane;Réparation;Remplacement du module;165;12250;Terminée
+INT-031;EQ-001;INC-031;2026-05-05;S. Haddad;Maintenance corrective;Remplacement du module;120;12500;Terminée
+INT-032;EQ-002;INC-032;2026-05-09;A. Benali;Réparation;Diagnostic de connectivité;-20;11750;Terminée
+INT-033;EQ-003;INC-033;2026-05-13;M. Saidi;Remplacement;Diagnostic de connectivité;60;5000;Terminée
+INT-034;EQ-004;INC-034;2026-05-17;M. Saidi;Maintenance corrective;Vérification des interfaces;195;5250;Terminée
+INT-035;EQ-005;INC-035;2026-05-21;L. Ait Ali;Diagnostic;Diagnostic de connectivité;120;13750;Terminée
+INT-036;EQ-006;INC-036;2026-05-25;M. Saidi;Maintenance corrective;Vérification des interfaces;150;-300;Terminée
+INT-037;EQ-007;INC-037;2026-05-29;L. Ait Ali;Diagnostic;Remplacement du module;135;3750;Terminée
+INT-038;EQ-008;INC-038;2026-06-02;M. Saidi;Remplacement;Vérification des interfaces;75;8750;Terminée
+INT-039;EQ-009;INC-039;2026-06-06;M. Saidi;Diagnostic;Vérification des interfaces;165;14000;Terminée
+INT-040;EQ-999;INC-040;2026-06-10;L. Ait Ali;Réparation;Remplacement du module;120;13750;Terminée
+INT-041;EQ-011;INC-041;2026-06-14;M. Saidi;Remplacement;Diagnostic de connectivité;165;3750;Terminée
+INT-042;EQ-012;INC-042;2026-06-18;M. Saidi;Réparation;Remplacement du module;60;14750;Terminée
+INT-043;EQ-013;INC-999;2026-01-03;L. Ait Ali;Diagnostic;Remplacement du module;30;11250;Terminée
+INT-044;EQ-014;INC-044;2026-01-07;L. Ait Ali;Diagnostic;Vérification des interfaces;75;14000;Terminée
+INT-045;EQ-015;INC-045;2026-01-11;N. Amrane;Réparation;Remplacement du module;120;12500;Terminée
+INT-046;EQ-016;INC-046;2026-01-15;S. Haddad;Réparation;Diagnostic de connectivité;165;9000;Terminée
+INT-047;EQ-017;INC-047;2026-01-19;S. Haddad;RÉPARATION;Vérification des interfaces;165;9500;Terminée
+INT-048;EQ-018;INC-048;2026-01-23;A. Benali;Maintenance corrective;Diagnostic de connectivité;60;5250;Terminée
+INT-049;EQ-019;INC-049;2026-01-27;M. Saidi;Réparation;Réinitialisation et tests;30;12250;Terminée
+INT-050;EQ-020;INC-050;2026-01-31;N. Amrane;Réparation;Diagnostic de connectivité;120;13750;Terminée
+INT-051;EQ-021;INC-051;2026-02-04;A. Benali;Remplacement;Réinitialisation et tests;195;6750;Terminée
+INT-052;EQ-022;INC-052;2026/05/19;L. Ait Ali;Maintenance corrective;Vérification des interfaces;45;6750;Terminée
+INT-053;EQ-023;INC-053;2026-02-12;M. Saidi;Remplacement;Remplacement du module;135;3750;Terminée
+INT-054;EQ-024;INC-054;2026-02-16;N. Amrane;Maintenance corrective;Vérification des interfaces;45;14250;Terminée
+INT-055;EQ-025;INC-055;2026-02-20;A. Benali;Remplacement;Diagnostic de connectivité;105;6000;Terminée
+INT-056;EQ-026;INC-056;2026-02-24;A. Benali;Maintenance corrective;Vérification des interfaces;120;14000;Terminée
+INT-057;EQ-027;INC-057;2026-02-28;A. Benali;Réparation;Remplacement du module;195;5250;Terminée
+INT-058;EQ-028;INC-058;2026-03-04;L. Ait Ali;Remplacement;Diagnostic de connectivité;;13000;Terminée
+INT-059;EQ-029;INC-059;2026-03-08;M. Saidi;Diagnostic;Réinitialisation et tests;180;5000;Terminée
+INT-060;EQ-030;INC-060;2026-03-12;L. Ait Ali;Remplacement;Remplacement du module;75;13750;Terminée
+INT-061;EQ-001;INC-061;2026-03-16;A. Benali;Remplacement;Vérification des interfaces;75;14250;Terminée
+INT-062;EQ-002;INC-062;2026-03-20;N. Amrane;Remplacement;Diagnostic de connectivité;90;;Terminée
+INT-063;EQ-003;INC-063;2026-03-24;N. Amrane;Remplacement;Diagnostic de connectivité;45;2000;Terminée
+INT-064;EQ-004;INC-064;2026-03-28;N. Amrane;Remplacement;Remplacement du module;120;9500;Terminée
+INT-065;EQ-005;INC-065;2026-04-01;L. Ait Ali;Réparation;Diagnostic de connectivité;180;4500;Terminée
+INT-066;EQ-001;INC-001;2026-05-15;N. Amrane;Diagnostic;Réinitialisation et tests;120;11250;Terminée
+INT-067;EQ-002;INC-002;2026-05-19;S. Haddad;Réparation;Remplacement du module;30;5500;Terminée
+INT-068;EQ-003;INC-003;2026-05-23;L. Ait Ali;Remplacement;Vérification des interfaces;60;8750;Terminée
+INT-069;EQ-004;INC-004;;M. Saidi;Réparation;Réinitialisation et tests;165;1750;Terminée
+INT-070;EQ-005;INC-005;2026-05-31;A. Benali;Diagnostic;Réinitialisation et tests;180;2250;Terminée
+INT-071;EQ-006;INC-006;2026-06-04;L. Ait Ali;Réparation;Vérification des interfaces;45;11750;Terminée
+INT-072;EQ-007;INC-007;2026-06-08;L. Ait Ali;Remplacement;Réinitialisation et tests;120;7000;Terminée
+INT-073;EQ-008;INC-008;2026-06-12;N. Amrane;Réparation;Remplacement du module;165;13500;Terminée
+INT-074;EQ-009;INC-009;2026-06-16;L. Ait Ali;Réparation;Réinitialisation et tests;120;6500;Terminée
+INT-075;EQ-010;INC-010;2026-01-01;M. Saidi;Maintenance corrective;Diagnostic de connectivité;195;10250;Terminée
+INT-076;EQ-011;INC-011;2026-01-05;A. Benali;Maintenance corrective;Diagnostic de connectivité;75;3750; terminée 
+INT-077;EQ-012;INC-012;2026-01-09;N. Amrane;Remplacement;Réinitialisation et tests;135;12750;Terminée
+INT-078;EQ-013;INC-013;2026-01-13;A. Benali;Maintenance corrective;Remplacement du module;60;1250;Terminée
+INT-079;EQ-014;INC-014;2026-01-17;A. Benali;Réparation;Diagnostic de connectivité;105;13750;Terminée
+INT-080;EQ-030;INC-015;2026-01-21;S. Haddad;Maintenance corrective;Remplacement du module;90;3250;Terminée
+INT-081;EQ-016;INC-016;2026-01-25;S. Haddad;Remplacement;Vérification des interfaces;135;2250;Terminée
+INT-082;EQ-017;INC-017;2026-01-29;A. Benali;Réparation;Vérification des interfaces;105;11250;Terminée
+INT-083;EQ-018;INC-018;2026-02-02;S. Haddad;Réparation;Remplacement du module;90;6750;Terminée
+INT-084;EQ-019;INC-019;2026-02-06;S. Haddad;Réparation;Remplacement du module;90;2250;Terminée
+INT-004;EQ-004;INC-004;2026-01-17;A. Benali;Diagnostic;Remplacement du module;60;12500;Terminée
+INT-013;EQ-013;INC-013;2026-02-22;A. Benali;Diagnostic;Vérification des interfaces;180;11500;Terminée
+INT-022;EQ-022;INC-022;2026-03-30;N. Amrane;Maintenance corrective;Remplacement du module;90;7000;Terminée
+INT-035;EQ-005;INC-035;2026-05-21;L. Ait Ali;Diagnostic;Diagnostic de connectivité;120;13750;Terminée
+INT-050;EQ-020;INC-050;2026-01-31;N. Amrane;Réparation;Diagnostic de connectivité;120;13750;Terminée
+INT-072;EQ-007;INC-007;2026-06-08;L. Ait Ali;Remplacement;Réinitialisation et tests;120;7000;Terminée

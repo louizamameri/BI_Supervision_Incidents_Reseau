@@ -1,0 +1,2214 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/21/2026 5:40:52 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-V06VBMU"
+  DTS:CreatorName="DESKTOP-V06VBMU\CBS"
+  DTS:DTSID="{4350F6E2-EEA2-474F-92A5-80771D0546B5}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1036"
+  DTS:ObjectName="01_Extraction_OLTP"
+  DTS:PackageType="5"
+  DTS:VersionBuild="4"
+  DTS:VersionGUID="{A80B6276-F59F-4910-9E0F-803AD7DBD01B}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Equipement"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Tâche de flux de données"
+      DTS:DTSID="{99D9466E-AAB5-485A-A3D3-CFFCD8923CEF}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Equipement"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Equipement\Destination OLE DB"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+              description="Destination OLE DB"
+              name="Destination OLE DB"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowset">[dbo].[ods_Equipement]</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Commande SQL à exécuter."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le mode utilisé pour accéder à la base de données."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Equipement\Destination OLE DB.Connections[OleDbConnection]"
+                  connectionManagerID="{F30A0770-1237-44AE-A4F3-9E6C7AC8A149}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_ODS]"
+                  description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+                  errorOrTruncationOperation="Insérer"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="Entrée de destination OLE DB">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[id_equipement]"
+                      cachedDataType="i4"
+                      cachedName="id_equipement"
+                      externalMetadataColumnId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_equipement]"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_equipement]" />
+                    <inputColumn
+                      refId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[code_equipement]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="20"
+                      cachedName="code_equipement"
+                      externalMetadataColumnId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[code_equipement]"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[code_equipement]" />
+                    <inputColumn
+                      refId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[nom]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="nom"
+                      externalMetadataColumnId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[nom]"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[nom]" />
+                    <inputColumn
+                      refId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[type]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="type"
+                      externalMetadataColumnId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[type]"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[type]" />
+                    <inputColumn
+                      refId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[id_site]"
+                      cachedDataType="i4"
+                      cachedName="id_site"
+                      externalMetadataColumnId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_site]"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_site]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_equipement]"
+                      dataType="i4"
+                      name="id_equipement" />
+                    <externalMetadataColumn
+                      refId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[code_equipement]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      name="code_equipement" />
+                    <externalMetadataColumn
+                      refId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[nom]"
+                      dataType="wstr"
+                      length="100"
+                      name="nom" />
+                    <externalMetadataColumn
+                      refId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[type]"
+                      dataType="wstr"
+                      length="50"
+                      name="type" />
+                    <externalMetadataColumn
+                      refId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_site]"
+                      dataType="i4"
+                      name="id_site" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Equipement\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de destination OLE DB"
+                  synchronousInputId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Equipement\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Equipement\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Equipement\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Equipement\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Equipement\Source OLE DB"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="Source OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;7"
+              description="Source OLE DB"
+              name="Source OLE DB"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowset">[dbo].[EQUIPEMENT]</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Commande SQL à exécuter."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="Variable contenant la commande SQL à exécuter."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le mode utilisé pour accéder à la base de données."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="Mappages entre les paramètres de la commande SQL et les variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Equipement\Source OLE DB.Connections[OleDbConnection]"
+                  connectionManagerID="{43AA0A2E-2479-4D35-8FC2-A58B7D9240C0}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLTP]"
+                  description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB]"
+                  name="Sortie de source OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_equipement]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_equipement]"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_equipement]"
+                      name="id_equipement"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[code_equipement]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[code_equipement]"
+                      length="20"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[code_equipement]"
+                      name="code_equipement"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[nom]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[nom]"
+                      length="100"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[nom]"
+                      name="nom"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[type]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[type]"
+                      length="50"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[type]"
+                      name="type"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_site]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_site]"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_site]"
+                      name="id_site"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_equipement]"
+                      dataType="i4"
+                      name="id_equipement" />
+                    <externalMetadataColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[code_equipement]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      name="code_equipement" />
+                    <externalMetadataColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[nom]"
+                      dataType="wstr"
+                      length="100"
+                      name="nom" />
+                    <externalMetadataColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[type]"
+                      dataType="wstr"
+                      length="50"
+                      name="type" />
+                    <externalMetadataColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_site]"
+                      dataType="i4"
+                      name="id_site" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB]"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de source OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_equipement]"
+                      dataType="i4"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_equipement]"
+                      name="id_equipement" />
+                    <outputColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[code_equipement]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[code_equipement]"
+                      name="code_equipement" />
+                    <outputColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[nom]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[nom]"
+                      name="nom" />
+                    <outputColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[type]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[type]"
+                      name="type" />
+                    <outputColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_site]"
+                      dataType="i4"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_site]"
+                      name="id_site" />
+                    <outputColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Equipement\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Equipement.Paths[Sortie de source OLE DB]"
+              endId="Package\Equipement\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+              name="Sortie de source OLE DB"
+              startId="Package\Equipement\Source OLE DB.Outputs[Sortie de source OLE DB]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Incident"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Tâche de flux de données"
+      DTS:DTSID="{1EC818AA-DDF2-4822-A889-D3F140ABA923}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Incident"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Incident\Destination OLE DB"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+              description="Destination OLE DB"
+              name="Destination OLE DB"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowset">[dbo].[ods_Incident]</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Commande SQL à exécuter."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le mode utilisé pour accéder à la base de données."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Incident\Destination OLE DB.Connections[OleDbConnection]"
+                  connectionManagerID="{F30A0770-1237-44AE-A4F3-9E6C7AC8A149}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_ODS]"
+                  description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+                  errorOrTruncationOperation="Insérer"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="Entrée de destination OLE DB">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[type]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="type"
+                      externalMetadataColumnId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[type]"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[type]" />
+                    <inputColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[id_equipement]"
+                      cachedDataType="i4"
+                      cachedName="id_equipement"
+                      externalMetadataColumnId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_equipement]"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_equipement]" />
+                    <inputColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[id_incident]"
+                      cachedDataType="i4"
+                      cachedName="id_incident"
+                      externalMetadataColumnId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_incident]"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_incident]" />
+                    <inputColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[code_incident]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="20"
+                      cachedName="code_incident"
+                      externalMetadataColumnId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[code_incident]"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[code_incident]" />
+                    <inputColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[date_detection]"
+                      cachedDataType="dbTimeStamp2"
+                      cachedName="date_detection"
+                      cachedScale="7"
+                      externalMetadataColumnId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[date_detection]"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[date_detection]" />
+                    <inputColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[gravite]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="gravite"
+                      externalMetadataColumnId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[gravite]"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[gravite]" />
+                    <inputColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[etat]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="etat"
+                      externalMetadataColumnId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[etat]"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[etat]" />
+                    <inputColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[date_cloture]"
+                      cachedDataType="dbTimeStamp2"
+                      cachedName="date_cloture"
+                      cachedScale="7"
+                      externalMetadataColumnId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[date_cloture]"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[date_cloture]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_equipement]"
+                      dataType="i4"
+                      name="id_equipement" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[type]"
+                      dataType="wstr"
+                      length="100"
+                      name="type" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_incident]"
+                      dataType="i4"
+                      name="id_incident" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[code_incident]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      name="code_incident" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[date_detection]"
+                      dataType="dbTimeStamp2"
+                      name="date_detection"
+                      scale="7" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[gravite]"
+                      dataType="wstr"
+                      length="50"
+                      name="gravite" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[etat]"
+                      dataType="wstr"
+                      length="50"
+                      name="etat" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[date_cloture]"
+                      dataType="dbTimeStamp2"
+                      name="date_cloture"
+                      scale="7" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Incident\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de destination OLE DB"
+                  synchronousInputId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Incident\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Incident\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Incident\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Incident\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Incident\Source OLE DB"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="Source OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;7"
+              description="Source OLE DB"
+              name="Source OLE DB"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowset">[dbo].[INCIDENT]</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Commande SQL à exécuter."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="Variable contenant la commande SQL à exécuter."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le mode utilisé pour accéder à la base de données."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="Mappages entre les paramètres de la commande SQL et les variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Incident\Source OLE DB.Connections[OleDbConnection]"
+                  connectionManagerID="{43AA0A2E-2479-4D35-8FC2-A58B7D9240C0}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLTP]"
+                  description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB]"
+                  name="Sortie de source OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_incident]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_incident]"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_incident]"
+                      name="id_incident"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[code_incident]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[code_incident]"
+                      length="20"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[code_incident]"
+                      name="code_incident"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[date_detection]"
+                      dataType="dbTimeStamp2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[date_detection]"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[date_detection]"
+                      name="date_detection"
+                      scale="7"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[type]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[type]"
+                      length="100"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[type]"
+                      name="type"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[gravite]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[gravite]"
+                      length="50"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[gravite]"
+                      name="gravite"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[etat]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[etat]"
+                      length="50"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[etat]"
+                      name="etat"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[date_cloture]"
+                      dataType="dbTimeStamp2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[date_cloture]"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[date_cloture]"
+                      name="date_cloture"
+                      scale="7"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_equipement]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_equipement]"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_equipement]"
+                      name="id_equipement"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_incident]"
+                      dataType="i4"
+                      name="id_incident" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[code_incident]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      name="code_incident" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[date_detection]"
+                      dataType="dbTimeStamp2"
+                      name="date_detection"
+                      scale="7" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[type]"
+                      dataType="wstr"
+                      length="100"
+                      name="type" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[gravite]"
+                      dataType="wstr"
+                      length="50"
+                      name="gravite" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[etat]"
+                      dataType="wstr"
+                      length="50"
+                      name="etat" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[date_cloture]"
+                      dataType="dbTimeStamp2"
+                      name="date_cloture"
+                      scale="7" />
+                    <externalMetadataColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_equipement]"
+                      dataType="i4"
+                      name="id_equipement" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB]"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de source OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_incident]"
+                      dataType="i4"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_incident]"
+                      name="id_incident" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[code_incident]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[code_incident]"
+                      name="code_incident" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[date_detection]"
+                      dataType="dbTimeStamp2"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[date_detection]"
+                      name="date_detection"
+                      scale="7" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[type]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[type]"
+                      name="type" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[gravite]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[gravite]"
+                      name="gravite" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[etat]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[etat]"
+                      name="etat" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[date_cloture]"
+                      dataType="dbTimeStamp2"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[date_cloture]"
+                      name="date_cloture"
+                      scale="7" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_equipement]"
+                      dataType="i4"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_equipement]"
+                      name="id_equipement" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Incident\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Incident.Paths[Sortie de source OLE DB]"
+              endId="Package\Incident\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+              name="Sortie de source OLE DB"
+              startId="Package\Incident\Source OLE DB.Outputs[Sortie de source OLE DB]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Journal"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Tâche d'exécution de requêtes SQL"
+      DTS:DTSID="{B5F91C03-CDB7-41D3-B04C-796AE28E8B27}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Journal"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{F30A0770-1237-44AE-A4F3-9E6C7AC8A149}"
+          SQLTask:SqlStatementSource="EXEC dbo.sp_Journal N'01';" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Releve"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Tâche de flux de données"
+      DTS:DTSID="{B39E9767-354E-49D0-972B-18FECB785DF4}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Releve"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Releve\Destination OLE DB"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+              description="Destination OLE DB"
+              name="Destination OLE DB"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowset">[dbo].[ods_Releve]</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Commande SQL à exécuter."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le mode utilisé pour accéder à la base de données."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Releve\Destination OLE DB.Connections[OleDbConnection]"
+                  connectionManagerID="{F30A0770-1237-44AE-A4F3-9E6C7AC8A149}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_ODS]"
+                  description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+                  errorOrTruncationOperation="Insérer"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="Entrée de destination OLE DB">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[id_releve]"
+                      cachedDataType="i4"
+                      cachedName="id_releve"
+                      externalMetadataColumnId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_releve]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_releve]" />
+                    <inputColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[date_heure]"
+                      cachedDataType="dbTimeStamp2"
+                      cachedName="date_heure"
+                      cachedScale="7"
+                      externalMetadataColumnId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[date_heure]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[date_heure]" />
+                    <inputColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[cpu]"
+                      cachedDataType="numeric"
+                      cachedName="cpu"
+                      cachedPrecision="5"
+                      cachedScale="2"
+                      externalMetadataColumnId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[cpu]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[cpu]" />
+                    <inputColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[memoire]"
+                      cachedDataType="numeric"
+                      cachedName="memoire"
+                      cachedPrecision="5"
+                      cachedScale="2"
+                      externalMetadataColumnId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[memoire]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[memoire]" />
+                    <inputColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[trafic]"
+                      cachedDataType="numeric"
+                      cachedName="trafic"
+                      cachedPrecision="12"
+                      cachedScale="2"
+                      externalMetadataColumnId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[trafic]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[trafic]" />
+                    <inputColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[latence]"
+                      cachedDataType="numeric"
+                      cachedName="latence"
+                      cachedPrecision="10"
+                      cachedScale="2"
+                      externalMetadataColumnId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[latence]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[latence]" />
+                    <inputColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[id_equipement]"
+                      cachedDataType="i4"
+                      cachedName="id_equipement"
+                      externalMetadataColumnId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_equipement]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_equipement]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_releve]"
+                      dataType="i4"
+                      name="id_releve" />
+                    <externalMetadataColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[date_heure]"
+                      dataType="dbTimeStamp2"
+                      name="date_heure"
+                      scale="7" />
+                    <externalMetadataColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[cpu]"
+                      dataType="numeric"
+                      name="cpu"
+                      precision="5"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[memoire]"
+                      dataType="numeric"
+                      name="memoire"
+                      precision="5"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[trafic]"
+                      dataType="numeric"
+                      name="trafic"
+                      precision="12"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[latence]"
+                      dataType="numeric"
+                      name="latence"
+                      precision="10"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_equipement]"
+                      dataType="i4"
+                      name="id_equipement" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Releve\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de destination OLE DB"
+                  synchronousInputId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Releve\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Releve\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Releve\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Releve\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Releve\Source OLE DB"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="Source OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;7"
+              description="Source OLE DB"
+              name="Source OLE DB"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowset">[dbo].[RELEVE_PERFORMANCE]</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Commande SQL à exécuter."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="Variable contenant la commande SQL à exécuter."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le mode utilisé pour accéder à la base de données."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="Mappages entre les paramètres de la commande SQL et les variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Releve\Source OLE DB.Connections[OleDbConnection]"
+                  connectionManagerID="{43AA0A2E-2479-4D35-8FC2-A58B7D9240C0}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLTP]"
+                  description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB]"
+                  name="Sortie de source OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_releve]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_releve]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_releve]"
+                      name="id_releve"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[date_heure]"
+                      dataType="dbTimeStamp2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[date_heure]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[date_heure]"
+                      name="date_heure"
+                      scale="7"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[cpu]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[cpu]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[cpu]"
+                      name="cpu"
+                      precision="5"
+                      scale="2"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[memoire]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[memoire]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[memoire]"
+                      name="memoire"
+                      precision="5"
+                      scale="2"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[trafic]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[trafic]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[trafic]"
+                      name="trafic"
+                      precision="12"
+                      scale="2"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[latence]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[latence]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[latence]"
+                      name="latence"
+                      precision="10"
+                      scale="2"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_equipement]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_equipement]"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_equipement]"
+                      name="id_equipement"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_releve]"
+                      dataType="i4"
+                      name="id_releve" />
+                    <externalMetadataColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[date_heure]"
+                      dataType="dbTimeStamp2"
+                      name="date_heure"
+                      scale="7" />
+                    <externalMetadataColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[cpu]"
+                      dataType="numeric"
+                      name="cpu"
+                      precision="5"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[memoire]"
+                      dataType="numeric"
+                      name="memoire"
+                      precision="5"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[trafic]"
+                      dataType="numeric"
+                      name="trafic"
+                      precision="12"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[latence]"
+                      dataType="numeric"
+                      name="latence"
+                      precision="10"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_equipement]"
+                      dataType="i4"
+                      name="id_equipement" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB]"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de source OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_releve]"
+                      dataType="i4"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_releve]"
+                      name="id_releve" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[date_heure]"
+                      dataType="dbTimeStamp2"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[date_heure]"
+                      name="date_heure"
+                      scale="7" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[cpu]"
+                      dataType="numeric"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[cpu]"
+                      name="cpu"
+                      precision="5"
+                      scale="2" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[memoire]"
+                      dataType="numeric"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[memoire]"
+                      name="memoire"
+                      precision="5"
+                      scale="2" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[trafic]"
+                      dataType="numeric"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[trafic]"
+                      name="trafic"
+                      precision="12"
+                      scale="2" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[latence]"
+                      dataType="numeric"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[latence]"
+                      name="latence"
+                      precision="10"
+                      scale="2" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_equipement]"
+                      dataType="i4"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_equipement]"
+                      name="id_equipement" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Releve\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Releve.Paths[Sortie de source OLE DB]"
+              endId="Package\Releve\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+              name="Sortie de source OLE DB"
+              startId="Package\Releve\Source OLE DB.Outputs[Sortie de source OLE DB]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Site"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Tâche de flux de données"
+      DTS:DTSID="{96B41E0C-B775-4C3A-B4FD-A7E48ADD0C90}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Site"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Site\Destination OLE DB"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+              description="Destination OLE DB"
+              name="Destination OLE DB"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowset">[dbo].[ods_Site]</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Commande SQL à exécuter."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le mode utilisé pour accéder à la base de données."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Site\Destination OLE DB.Connections[OleDbConnection]"
+                  connectionManagerID="{F30A0770-1237-44AE-A4F3-9E6C7AC8A149}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_ODS]"
+                  description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+                  errorOrTruncationOperation="Insérer"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="Entrée de destination OLE DB">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[id_site]"
+                      cachedDataType="i4"
+                      cachedName="id_site"
+                      externalMetadataColumnId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_site]"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_site]" />
+                    <inputColumn
+                      refId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[nom_site]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="nom_site"
+                      externalMetadataColumnId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[nom_site]"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[nom_site]" />
+                    <inputColumn
+                      refId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[ville]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="ville"
+                      externalMetadataColumnId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[ville]"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[ville]" />
+                    <inputColumn
+                      refId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[region]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="region"
+                      externalMetadataColumnId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[region]"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[region]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[id_site]"
+                      dataType="i4"
+                      name="id_site" />
+                    <externalMetadataColumn
+                      refId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[nom_site]"
+                      dataType="wstr"
+                      length="100"
+                      name="nom_site" />
+                    <externalMetadataColumn
+                      refId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[ville]"
+                      dataType="wstr"
+                      length="100"
+                      name="ville" />
+                    <externalMetadataColumn
+                      refId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[region]"
+                      dataType="wstr"
+                      length="100"
+                      name="region" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Site\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de destination OLE DB"
+                  synchronousInputId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Site\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Site\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Site\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Site\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Site\Source OLE DB"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="Source OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;7"
+              description="Source OLE DB"
+              name="Source OLE DB"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowset">[dbo].[SITE]</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Commande SQL à exécuter."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="Variable contenant la commande SQL à exécuter."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le mode utilisé pour accéder à la base de données."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="Mappages entre les paramètres de la commande SQL et les variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Site\Source OLE DB.Connections[OleDbConnection]"
+                  connectionManagerID="{43AA0A2E-2479-4D35-8FC2-A58B7D9240C0}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLTP]"
+                  description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB]"
+                  name="Sortie de source OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_site]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_site]"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[id_site]"
+                      name="id_site"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[nom_site]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[nom_site]"
+                      length="100"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[nom_site]"
+                      name="nom_site"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[ville]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[ville]"
+                      length="100"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[ville]"
+                      name="ville"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[region]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[region]"
+                      length="100"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].Columns[region]"
+                      name="region"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[id_site]"
+                      dataType="i4"
+                      name="id_site" />
+                    <externalMetadataColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[nom_site]"
+                      dataType="wstr"
+                      length="100"
+                      name="nom_site" />
+                    <externalMetadataColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[ville]"
+                      dataType="wstr"
+                      length="100"
+                      name="ville" />
+                    <externalMetadataColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB].ExternalColumns[region]"
+                      dataType="wstr"
+                      length="100"
+                      name="region" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Site\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB]"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de source OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_site]"
+                      dataType="i4"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[id_site]"
+                      name="id_site" />
+                    <outputColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[nom_site]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[nom_site]"
+                      name="nom_site" />
+                    <outputColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ville]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ville]"
+                      name="ville" />
+                    <outputColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[region]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[region]"
+                      name="region" />
+                    <outputColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Site\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Site\Source OLE DB.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Site.Paths[Sortie de source OLE DB]"
+              endId="Package\Site\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+              name="Sortie de source OLE DB"
+              startId="Package\Site\Source OLE DB.Outputs[Sortie de source OLE DB]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Vider les tables"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Tâche d'exécution de requêtes SQL"
+      DTS:DTSID="{DF76E5DB-0A79-4B3F-9DE8-D4BC2DA7C4CC}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Vider les tables"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{F30A0770-1237-44AE-A4F3-9E6C7AC8A149}"
+          SQLTask:SqlStatementSource="DELETE FROM ods_Releve;&#xA;&#xA;DELETE FROM ods_Incident;&#xA;&#xA;DELETE FROM ods_Equipement;&#xA;&#xA;DELETE FROM ods_Site;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Contrainte]"
+      DTS:CreationName=""
+      DTS:DTSID="{608DCD61-27BB-401C-A5F6-3C763822A2FB}"
+      DTS:From="Package\Vider les tables"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Contrainte"
+      DTS:To="Package\Site" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Contrainte 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{A7518C14-FE4E-492D-8CDC-FF8121EF2222}"
+      DTS:From="Package\Site"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Contrainte 1"
+      DTS:To="Package\Equipement" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Contrainte 2]"
+      DTS:CreationName=""
+      DTS:DTSID="{081A22A2-1A9B-483B-82B8-993F5B4C9F22}"
+      DTS:From="Package\Equipement"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Contrainte 2"
+      DTS:To="Package\Incident" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Contrainte 3]"
+      DTS:CreationName=""
+      DTS:DTSID="{3F1E6B74-7BB7-4DF7-8B79-42219F88F332}"
+      DTS:From="Package\Incident"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Contrainte 3"
+      DTS:To="Package\Releve" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Contrainte 4]"
+      DTS:CreationName=""
+      DTS:DTSID="{8FF460E0-7F0C-42EF-A6DE-C44C199C3B2F}"
+      DTS:From="Package\Releve"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Contrainte 4"
+      DTS:To="Package\Journal" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--Cette section CDATA contient des informations sur la disposition du package. Elle comprend des informations telles que les coordonnées (x,y), la largeur et la hauteur.-->
+<!--Si vous modifiez manuellement cette section et commettez une erreur, vous pouvez la supprimer. -->
+<!--Le package pourra toujours se charger normalement, mais les informations de disposition précédente seront perdues et le concepteur réorganisera automatiquement les éléments sur l'aire de conception.-->
+<Objects
+  Version="8">
+  <!--Chaque nœud ci-dessous contiendra des propriétés qui n'affectent pas le comportement d'exécution.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="150.666666666667,42.6666666666667"
+          Id="Package\Vider les tables"
+          TopLeft="176.874992093072,12.3499994111062" />
+        <NodeLayout
+          Size="97.3333333333334,42.6666666666667"
+          Id="Package\Site"
+          TopLeft="197.99999139458,80.899996404648" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Contrainte]"
+          TopLeft="249.437491743826,55.0166660777728">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,25.8833303268752"
+              Start="0,0"
+              End="0,18.3833303268752">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,18.3833303268752" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="136,42.6666666666667"
+          Id="Package\Equipement"
+          TopLeft="179.999991953373,148.849992902279" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Contrainte 1]"
+          TopLeft="247.33332500731,123.566663071315">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,25.2833298309645"
+              Start="0,0"
+              End="0,17.7833298309645">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,17.7833298309645" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="117.333333333334,42.6666666666667"
+          Id="Package\Incident"
+          TopLeft="190.624991478399,216.44998967886" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Contrainte 2]"
+          TopLeft="248.645825049219,191.516659568946">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,24.9333301099143"
+              Start="0,0"
+              End="0,17.4333301099143">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,17.4333301099143" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="110.666666666667,42.6666666666667"
+          Id="Package\Releve"
+          TopLeft="198.124991143123,288.59998623848" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Contrainte 3]"
+          TopLeft="251.374991310761,259.116656345527">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,29.4833298929533"
+              Start="0,0"
+              End="0,21.9833298929533">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.9833298929533" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="113.333333333334,42.6666666666667"
+          Id="Package\Journal"
+          TopLeft="183.124991813675,354.89998307705" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Contrainte 4]"
+          TopLeft="253.458324476456,331.266652905147">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-13.6666659961147,23.633330171903"
+              Start="0,0"
+              End="-13.6666659961147,16.133330171903">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,7.81666508595151" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,7.81666508595151"
+                    Point2="0,11.8166650859515"
+                    Point3="-4,11.8166650859515" />
+                  <mssgle:LineSegment
+                    End="-9.66666599611472,11.8166650859515" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-9.66666599611472,11.8166650859515"
+                    Point2="-13.6666659961147,11.8166650859515"
+                    Point3="-13.6666659961147,15.8166650859515" />
+                  <mssgle:LineSegment
+                    End="-13.6666659961147,16.133330171903" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Site">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="150.666666666667,42.6666666666667"
+          Id="Package\Site\Source OLE DB"
+          TopLeft="239.374989299104,44.1999978923798" />
+        <NodeLayout
+          Size="172,42.6666666666667"
+          Id="Package\Site\Destination OLE DB"
+          TopLeft="248.749988880009,146.249993026257" />
+        <EdgeLayout
+          Id="Package\Site.Paths[Sortie de source OLE DB]"
+          TopLeft="314.708322632437,86.8666645590465">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="20.0416662475715,59.3833284672103"
+              Start="0,0"
+              End="20.0416662475715,51.8833284672103">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,25.6916642336052" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,25.6916642336052"
+                    Point2="0,29.6916642336052"
+                    Point3="4,29.6916642336052" />
+                  <mssgle:LineSegment
+                    End="16.0416662475715,29.6916642336052" />
+                  <mssgle:CubicBezierSegment
+                    Point1="16.0416662475715,29.6916642336052"
+                    Point2="20.0416662475715,29.6916642336052"
+                    Point3="20.0416662475715,33.6916642336052" />
+                  <mssgle:LineSegment
+                    End="20.0416662475715,51.8833284672103" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Site\Source OLE DB">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Site\Destination OLE DB">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Equipement">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="150.666666666667,42.6666666666667"
+          Id="Package\Equipement\Source OLE DB"
+          TopLeft="433.999987065792,76.9999977052212" />
+        <NodeLayout
+          Size="172,42.6666666666667"
+          Id="Package\Equipement\Destination OLE DB"
+          TopLeft="447.99998664856,180.99999460578" />
+        <EdgeLayout
+          Id="Package\Equipement.Paths[Sortie de source OLE DB]"
+          TopLeft="509.333320399126,119.666664371888">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="24.6666662494343,61.3333302338919"
+              Start="0,0"
+              End="24.6666662494343,53.8333302338919">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,26.6666651169459" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,26.6666651169459"
+                    Point2="0,30.6666651169459"
+                    Point3="4,30.6666651169459" />
+                  <mssgle:LineSegment
+                    End="20.6666662494343,30.6666651169459" />
+                  <mssgle:CubicBezierSegment
+                    Point1="20.6666662494343,30.6666651169459"
+                    Point2="24.6666662494343,30.6666651169459"
+                    Point3="24.6666662494343,34.6666651169459" />
+                  <mssgle:LineSegment
+                    End="24.6666662494343,53.8333302338919" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Equipement\Source OLE DB">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Equipement\Destination OLE DB">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Incident">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="150.666666666667,42.6666666666667"
+          Id="Package\Incident\Source OLE DB"
+          TopLeft="360.999989241362,60.9999981820584" />
+        <NodeLayout
+          Size="172,42.6666666666667"
+          Id="Package\Incident\Destination OLE DB"
+          TopLeft="359.999989271164,190.999994307757" />
+        <EdgeLayout
+          Id="Package\Incident.Paths[Sortie de source OLE DB]"
+          TopLeft="436.333322574695,103.666664848725">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="9.66666669646901,87.3333294590315"
+              Start="0,0"
+              End="9.66666669646901,79.8333294590315">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,39.6666647295157" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,39.6666647295157"
+                    Point2="0,43.6666647295157"
+                    Point3="4,43.6666647295157" />
+                  <mssgle:LineSegment
+                    End="5.66666669646901,43.6666647295157" />
+                  <mssgle:CubicBezierSegment
+                    Point1="5.66666669646901,43.6666647295157"
+                    Point2="9.66666669646901,43.6666647295157"
+                    Point3="9.66666669646901,47.6666647295157" />
+                  <mssgle:LineSegment
+                    End="9.66666669646901,79.8333294590315" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Incident\Source OLE DB">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Incident\Destination OLE DB">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Releve">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="150.666666666667,42.6666666666667"
+          Id="Package\Releve\Source OLE DB"
+          TopLeft="350.999989539385,48.9999985396862" />
+        <NodeLayout
+          Size="172,42.6666666666667"
+          Id="Package\Releve\Destination OLE DB"
+          TopLeft="370.999988943339,151.999995470047" />
+        <EdgeLayout
+          Id="Package\Releve.Paths[Sortie de source OLE DB]"
+          TopLeft="426.333322872718,91.6666652063529">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="30.6666660706204,60.3333302636942"
+              Start="0,0"
+              End="30.6666660706204,52.8333302636942">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,26.1666651318471" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,26.1666651318471"
+                    Point2="0,30.1666651318471"
+                    Point3="4,30.1666651318471" />
+                  <mssgle:LineSegment
+                    End="26.6666660706204,30.1666651318471" />
+                  <mssgle:CubicBezierSegment
+                    Point1="26.6666660706204,30.1666651318471"
+                    Point2="30.6666660706204,30.1666651318471"
+                    Point3="30.6666660706204,34.1666651318471" />
+                  <mssgle:LineSegment
+                    End="30.6666660706204,52.8333302636942" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Releve\Source OLE DB">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Releve\Destination OLE DB">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

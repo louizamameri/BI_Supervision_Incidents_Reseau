@@ -1,0 +1,45 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="8520fa59-44d5-483a-88ad-277b3b9b65a0" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Cube_Supervision</ID>
+  <MeasureGroups>
+    <MeasureGroup>
+      <ID>FAIT PERFORMANCE</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="f9581368-0ff5-4d2d-98b2-9e37c69ce735">
+          <ID>FAIT PERFORMANCE</ID>
+          <Name>FAIT PERFORMANCE</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="25d40237-565b-48db-99ed-3579ba175f03">
+            <DataSourceViewID>BI Supervision Incidents Reseau DW</DataSourceViewID>
+            <TableID>dbo_FAIT_PERFORMANCE</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>FAIT INCIDENT MAINTENANCE</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="243f99bd-1141-400b-9027-9572d8abedfe">
+          <ID>FAIT INCIDENT MAINTENANCE</ID>
+          <Name>FAIT INCIDENT MAINTENANCE</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="0217bed3-d40c-448d-8b75-b8255a1c670b">
+            <DataSourceViewID>BI Supervision Incidents Reseau DW</DataSourceViewID>
+            <TableID>dbo_FAIT_INCIDENT_MAINTENANCE</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+  </MeasureGroups>
+</Cube>
